@@ -8,7 +8,7 @@ Google’s Search Quality Rater Guidelines serve as human evaluation standards a
 
 ## About the Author, Credits & Contact
 
-This skill was designed and developed by **Hossein Sadeghi**, Senior SEO Consultant and Founder of [Milan Studio](https://milanstudio.net).
+This skill was designed and developed by **Hossein Sadeghi**,  Consultant and Founder of [Milan Studio](https://milanstudio.net).
 
 - **Website:** [milanstudio.net](https://milanstudio.net)
 - **Get More Skills:** Join the Telegram channel [@milanstudio_net](https://t.me/milanstudio_net) for more specialized AI prompts, SEO workflows, and expert skills.
