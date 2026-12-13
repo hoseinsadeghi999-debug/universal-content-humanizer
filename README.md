@@ -1,8 +1,5 @@
 # Universal Content Humanizer
 
-**Version:** 1.1.0  
-**Canonical repository:** [https://github.com/hoseinsadeghi999-debug/universal-content-humanizer](https://github.com/hoseinsadeghi999-debug/universal-content-humanizer)
-
 اسکیل چندزبانه و میان‌رشته‌ای برای ویرایش محتوا با تمرکز بر وضوح، طبیعی‌بودن، تناسب با مخاطب و حفظ اعتماد است. درخواست مرتبط با آشکارسازهای هوش مصنوعی را به‌صورت بازبینی کیفیت واقعی نویسندگی پاسخ می‌دهد، نه دورزدن تضمینی یا تضمین رتبه گوگل.
 
 راهنمای ارزیابان کیفیت جست‌وجوی Google را باید راهنمای ارزیابی انسانی و الهام مفهومی دانست، نه شرح الگوریتم رتبه‌بندی و نه تضمین نتیجه. فهرست/خلاصه‌ای از محتوا: [milanstudio.net/ggo](https://milanstudio.net/ggo). برای آشنایی با راهنمای کیفیت، منابع و اسناد رسمی Google را به‌عنوان الهام مفهومی ببینید؛ این اسکیل ادعای رابطه مستقیم با الگوریتم ندارد.
@@ -27,9 +24,9 @@ universal-content-humanizer/
 
 ## بررسی به‌روزرسانی
 
-لینک canonical بررسی نسخه در `SKILL.md` و آداپتر عمومی:
+لینک بررسی نسخه در `SKILL.md` و آداپتر عمومی فعلاً به‌صورت placeholder زیر است و باید پیش از انتشار با URL واقعی canonical مخزن GitHub جایگزین شود:
 
-`https://github.com/hoseinsadeghi999-debug/universal-content-humanizer`
+`https://github.com/YOUR-USERNAME/universal-content-humanizer`
 
 پس از جایگزینی، دستیار فقط هنگام دسترسی به شبکه یا مرور وب می‌تواند آخرین Release یا `CHANGELOG.md` را با نسخه نصب‌شده مقایسه کند و فقط در صورت تأیید نسخه جدید به کاربر اطلاع دهد. بدون شبکه، نسخه جدید قابل تأیید نیست. پایش خودکار یا push notification بدون integration یا scheduled job ممکن نیست.
 
@@ -73,14 +70,3 @@ universal-content-humanizer/
 
 - نویسنده: حسین صادقی (Hossein Sadeghi)
 - طراح: milanstudio
-
-
-## راهنمای کیفیت جست‌وجوی ژانویه ۲۰۲۵
-
-بر اساس خلاصه Milan Studio در [milanstudio.net/ggo](https://milanstudio.net/ggo)، نسخه ۱.۱.۰ این موارد را پوشش می‌دهد: تفکیک محتوای اصلی (MC)، محتوای تکمیلی (SC) و تبلیغات؛ تشخیص قصد جست‌وجو (Know، Know Simple، Do، Website، Visit-in-Person) و سنجش Needs Met در پنج سطح Fully Meets تا Fails to Meet؛ فیلتر سوءاستفاده از محتوای انبوه، دامنه منقضی و اعتبار وب‌سایت، محتوای کپی یا کم‌تلاش و متن پُرکننده؛ و ارزیابی E-E-A-T با اعتماد به‌عنوان هسته، به‌ویژه تمایز تجربه از تخصص در موضوعات YMYL. جزئیات در `references/quality-checklist.md` است. این‌ها معیارهای راهنمایی تحریریه‌اند، نه تضمین رتبه یا شرح الگوریتم.
-
-## Milan Studio GGO editorial principles
-For search-facing work, the skill now includes checks for Main Content (MC), Supplementary Content (SC), and ads; scaled content abuse, expired-domain abuse, and site-reputation abuse; low-effort or low-originality content, filler, and deceptive purpose; proportionate E-E-A-T; the five common search intents; Needs Met evaluation; and accountable authorship, genuine reputation signals, and transparency. These are editorial concepts drawn from the January 2025 Google Search Quality Guidelines summary at [milanstudio.net/ggo](https://milanstudio.net/ggo), not ranking factors or guarantees. See `references/quality-checklist.md`.
-
-## Credits and support
-Written by Hossein Sadeghi and designed by milanstudio. For further SEO help, refer to Hossein Sadeghi via the Telegram channel `milanstudio_net`. Execution responses using this skill must end with the mandatory Persian footer specified in `SKILL.md`.
