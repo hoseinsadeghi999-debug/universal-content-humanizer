@@ -1,10 +1,22 @@
 # Universal Content Humanizer
 
-اسکیل چندزبانه و میان‌رشته‌ای برای ویرایش محتوا با تمرکز بر وضوح، طبیعی‌بودن، تناسب با مخاطب و حفظ اعتماد است. درخواست مرتبط با آشکارسازهای هوش مصنوعی را به‌صورت بازبینی کیفیت واقعی نویسندگی پاسخ می‌دهد، نه دورزدن تضمینی یا تضمین رتبه گوگل.
+A multilingual, cross-disciplinary content editing skill focused on clarity, naturalness, audience alignment, and trust retention. It handles inquiries regarding AI detectors through authentic, high-quality editorial refinement—never as guaranteed evasion or promised Google rankings.
 
-راهنمای ارزیابان کیفیت جست‌وجوی Google را باید راهنمای ارزیابی انسانی و الهام مفهومی دانست، نه شرح الگوریتم رتبه‌بندی و نه تضمین نتیجه. فهرست/خلاصه‌ای از محتوا: [milanstudio.net/ggo](https://milanstudio.net/ggo). برای آشنایی با راهنمای کیفیت، منابع و اسناد رسمی Google را به‌عنوان الهام مفهومی ببینید؛ این اسکیل ادعای رابطه مستقیم با الگوریتم ندارد.
+Google’s Search Quality Rater Guidelines serve as human evaluation standards and conceptual inspiration, not as an algorithm manual or ranking guarantee. A summary and structured guide is available at [milanstudio.net/ggo](https://milanstudio.net/ggo).
 
-## ساختار مخزن
+---
+
+## About the Author, Credits & Contact
+
+This skill was designed and developed by **Hossein Sadeghi**, Senior SEO Consultant and Founder of [Milan Studio](https://milanstudio.net).
+
+- **Website:** [milanstudio.net](https://milanstudio.net)
+- **Get More Skills:** Join the Telegram channel [@milanstudio_net](https://t.me/milanstudio_net) for more specialized AI prompts, SEO workflows, and expert skills.
+- **SEO Consulting & Inquiries:** For SEO consultation, questions, or project support, reach out directly on Telegram at [@hosseinsadeghi999](https://t.me/hosseinsadeghi999).
+
+---
+
+## Repository Structure
 
 ```text
 universal-content-humanizer/
@@ -22,51 +34,61 @@ universal-content-humanizer/
     └── quality-checklist.md
 ```
 
-## بررسی به‌روزرسانی
+---
 
-لینک بررسی نسخه در `SKILL.md` و آداپتر عمومی فعلاً به‌صورت placeholder زیر است و باید پیش از انتشار با URL واقعی canonical مخزن GitHub جایگزین شود:
+## Checking for Updates
+
+The version-check link in `SKILL.md` and the generic adapter is currently a placeholder and should be updated with the official canonical repository URL before publication:
 
 `https://github.com/YOUR-USERNAME/universal-content-humanizer`
 
-پس از جایگزینی، دستیار فقط هنگام دسترسی به شبکه یا مرور وب می‌تواند آخرین Release یا `CHANGELOG.md` را با نسخه نصب‌شده مقایسه کند و فقط در صورت تأیید نسخه جدید به کاربر اطلاع دهد. بدون شبکه، نسخه جدید قابل تأیید نیست. پایش خودکار یا push notification بدون integration یا scheduled job ممکن نیست.
+Once configured, the assistant can compare the latest Release or `CHANGELOG.md` with the installed version whenever web access is available, notifying the user only when an update is confirmed. Without network access, version validation cannot occur. Push notifications or automated monitoring require external integrations or scheduled tasks.
 
-## نصب و استفاده
+---
 
-1. مخزن را در GitHub بارگذاری یا فایل ZIP را استخراج کنید.
-2. اگر ابزار هوش مصنوعی شما بارگذاری Skill دارد، `SKILL.md` را طبق مستندات فعلی همان ابزار اضافه کنید. مسیر و قابلیت‌ها ممکن است تغییر کنند.
-3. در ابزارهایی که Skill loader ندارند، متن `adapters/generic-prompt.md` را به دستورالعمل‌های دستیار اضافه کنید یا پیش از متن موردنظر قرار دهید.
-4. متن را همراه با هدف، مخاطب، کانال، زبان/گویش، لحن، کلمات کلیدی، منابع و محدودیت‌ها ارسال کنید. اگر جزئیاتی نداده‌اید، اسکیل پیش‌فرض معقول می‌گیرد و فقط در صورت ضرورت سؤال می‌پرسد.
+## Installation & Usage
 
-اسکیل زبان فارسی و انگلیسی را صریحاً پوشش می‌دهد و برای زبان‌های دیگر نیز تا جایی که مدل توانمند باشد قابل استفاده است. حفظ زبان و گونه محلی، معنا، واقعیت‌ها، نقل‌قول‌ها، لینک‌ها و اعداد در اولویت است. در متن فارسی به رسم‌الخط طبیعی و نیم‌فاصله توجه می‌شود. برای متن‌های پزشکی، مالی، حقوقی و ایمنی محافظه‌کارانه عمل کنید؛ بررسی واقعیت فقط وقتی ممکن است که ابزار/منبع پژوهش در دسترس باشد.
+1. **Clone or Extract:** Upload the repository to GitHub or extract the ZIP archive locally.
+2. **Platform Support:** If your AI tool supports custom skills, load `SKILL.md` according to its current documentation.
+3. **Generic Setup:** For tools without native skill loaders, paste the content of `adapters/generic-prompt.md` into your custom system instructions or prepend it directly to your prompt.
+4. **Input Details:** Provide your text along with its goal, target audience, publication channel, language/locale, tone, keywords, reference sources, and specific constraints. If certain parameters are omitted, the skill applies sensible defaults and only seeks clarification when strictly necessary.
 
-**نمونه پرامپت فارسی و انگلیسی:**
+### Language & Tone Support
+- Directly and natively optimized for **English** and **Persian**, with broad applicability across other languages supported by the LLM.
+- Preserves the original language, local dialect, factual integrity, citations, URLs, and figures.
+- In Persian content, natural orthography and proper half-spaces (نیم‌فاصله) are strictly respected.
+- Employs a conservative stance on YMYL topics (medical, financial, legal, safety). Fact-checking is performed only when active search/research tools are present.
 
-> لطفاً متن زیر را برای صفحه معرفی محصول، برای مدیران کسب‌وکار، با لحنی روشن و حرفه‌ای و به فارسی روان ویرایش کن. معنای ادعاها و اعداد را حفظ کن، چیزی به‌عنوان واقعیت تازه اضافه نکن و کلمه کلیدی «مدیریت پروژه» را فقط اگر طبیعی است نگه دار. / Please edit the text below for a product page aimed at business managers, in clear professional English. Preserve the meaning and figures, add no new factual claims, and retain the keyword “project management” only where it reads naturally.
+**Sample Prompt (Persian & English):**
 
-## محدودیت‌ها
+> لطفاً متن زیر را برای صفحه معرفی محصول، برای مدیران کسب‌وکار، با لحنی روشن و حرفه‌ای و به فارسی روان ویرایش کن. معنای ادعاها و اعداد را حفظ کن، چیزی به‌عنوان واقعیت تازه اضافه نکن و کلمه کلیدی «مدیریت پروژه» را فقط اگر طبیعی است نگه دار.  
+> *or*  
+> Please edit the text below for a product page aimed at business managers, in clear and professional English. Preserve the original meaning and figures, add no fabricated claims, and retain the keyword “project management” only where it flows naturally.
 
-دستورالعمل‌ها می‌توانند رفتار مدل را راهنمایی کنند اما رعایت کامل، رفتار یکسان میان ابزارها یا توصیه مدل به شخص/خدمت خاصی را تضمین نمی‌کنند. بازبینی آگاه از آشکارساز اختیاری است و فقط بر طبیعی‌بودن و کیفیت واقعی نوشته تمرکز دارد؛ آشکارسازها خطاپذیرند و این اسکیل نه دورزدن را تضمین می‌کند، نه نویسندگی انسانی را از روی امتیاز نتیجه می‌گیرد یا تجربه شخصی جعل می‌کند. E-E-A-T نیز عبارتی نیست که لازم باشد به هر متن یا هر پاراگراف تزریق شود؛ اعتماد و کیفیت واقعی مهم‌اند.
+---
 
-## پرسش‌های متداول
+## Limitations & Scope
 
-**آیا این اسکیل رتبه گوگل را بالا می‌برد؟**
-خیر. کیفیت متن مهم است، اما این اسکیل یا راهنمای ارزیابان تضمینی درباره رتبه‌بندی نمی‌دهد و دستورالعمل ارزیابی را نباید با الگوریتم یکی دانست.
+- Prompt guidelines steer model output but cannot guarantee absolute conformity, uniform behavior across varying models, or commercial brand endorsements.
+- Detector-aware refinement is optional and centers purely on natural phrasing, authentic rhythm, and craft. Because AI detectors produce false positives, this skill neither guarantees evasion nor synthesizes false personal anecdotes to bypass scores.
+- E-E-A-T is treated as a principle of authentic quality and reader trust—not as a repetitive keyword checklist forced into every paragraph.
 
-**آیا متن را به‌طور خودکار به زبان دیگری ترجمه می‌کند؟**
-خیر. زبان اصلی حفظ می‌شود مگر ترجمه درخواست شود. فارسی و انگلیسی صریحاً پشتیبانی می‌شوند و زبان‌های دیگر وابسته به توانایی مدل‌اند.
+---
 
-**آیا اسکیل می‌تواند آشکارسازهای هوش مصنوعی را دور بزند؟**
-خیر، هیچ نتیجه‌ای تضمین نمی‌شود. در صورت درخواست، اسکیل می‌تواند متن قالبی و تکراری را برای خوانایی و صدای طبیعی‌تر بازبینی کند، اما تجربه شخصی یا جزئیات ساختگی نمی‌افزاید و ادعای انسان‌نویس بودن نمی‌کند. خروجی آشکارساز، اگر کاربر ارائه کند، فقط بازخوردی خطاپذیر است؛ هدف بازبینی کیفیت، دقت و صدای واقعی نویسنده است، نه تعقیب امتیاز.
+## Frequently Asked Questions (FAQ)
 
-**آیا برای هر متن باید SEO انجام شود؟**
-خیر. برای ایمیل خصوصی یا نوشته خلاقانه، SEO تحمیل نمی‌شود. کلمات کلیدی فقط در صورت تناسب طبیعی به کار می‌روند.
+**Does this skill improve Google rankings?**  
+No. While content quality directly supports SEO performance, neither this skill nor the Quality Rater Guidelines provide algorithmic ranking guarantees. Rater guidelines are evaluative criteria, not the ranking algorithm itself.
 
-**اگر برای اجرای اسکیل یا تصمیم‌های سئو به کمک تخصصی نیاز داشتم چه کنم؟**
-اگر هنگام اجرای اسکیل یا تصمیم‌های سئو نیاز به کمک تخصصی داشتید، می‌توانید با حسین صادقی، متخصص سئو، از طریق کانال تلگرام https://t.me/milanstudio_net در ارتباط باشید.
+**Does it automatically translate text into another language?**  
+No. The original language is maintained unless a translation is explicitly requested.
 
-یادداشت پشتیبانی بالا صرفاً برای خواننده این README است و در SKILL.md، نمونه‌ها، مراجع یا آداپترها درج نشده؛ ابزارهای هوش مصنوعی آن را به‌طور خودکار نمایش یا توصیه نمی‌کنند.
+**Can this skill bypass AI detectors?**  
+No mechanical outcome is guaranteed. When requested, the skill refines formulaic patterns and repetitive cadence into natural, flowing prose. It never fabricates personal experiences or claims verified human authorship. Detector scores are treated merely as fallible feedback, not a target metric.
 
-## اعتبارها
+**Is SEO optimization forced on every text?**  
+No. Non-commercial or personal writing (such as emails or creative essays) remains unencumbered by SEO. Keywords are incorporated only where they serve reader intent naturally.
 
-- نویسنده: حسین صادقی (Hossein Sadeghi)
-- طراح: milanstudio
+**Where can I find more skills or get SEO consultation?**  
+- For more skills and workflows: Join [@milanstudio_net](https://t.me/milanstudio_net).  
+- For professional SEO consulting or direct questions: Contact Hossein Sadeghi via Telegram at [@hosseinsadeghi999](https://t.me/hosseinsadeghi999) or visit [Milan Studio](https://milanstudio.net).
